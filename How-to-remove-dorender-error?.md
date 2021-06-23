@@ -1,0 +1,1 @@
+This error is not in this project but it is with QML media player. It is caused because some media files are not getting supported by Media Player because of there type. So to solve it please download Lavfilters in your pc.
